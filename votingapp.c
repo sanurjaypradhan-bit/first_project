@@ -3,7 +3,7 @@
 int main() {
     int birth_year, current_year, age;
 
-    printf("Enter your birth year: ");
+    printf("Enter your birth year  ");
     scanf("%d", &birth_year);
 
     printf("Enter current year: ");
